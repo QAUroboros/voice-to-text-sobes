@@ -17,3 +17,18 @@ build/
 
 # VSCode (если вдруг используешь)
 .vscode/
+# Media (raw calls)
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.aac
+*.ogg
+*.mp4
+*.mov
+
+# Transcription outputs
+transcripts/
+
+# Misc
+*.tmp
